@@ -4,10 +4,10 @@
   "description": "Backend API gateway for Wishes Bank LTD",
   "main": "dist/server.js",
   "scripts": {
-    "build": "tsc",
+    "build": "node init && tsc",
     "seed": "tsc && node dist/scripts/seed.js",
-    "start": "node dist/server.js",
-    "dev": "tsc && node dist/server.js",
+    "start": "node init && node dist/server.js",
+    "dev": "node init && tsc && node dist/server.js",
     "vercel-build": "tsc"
   },
   "dependencies": {
